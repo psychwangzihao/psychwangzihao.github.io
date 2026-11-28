@@ -101,6 +101,11 @@
   "awards": [
     {
       "date": "2026-11",
+      "title": "First-Class Scholarship, Top-Notch Student Training Program in Basic Disciplines",
+      "awarder": "Chu Kochen Honors College, Zhejiang University"
+    },
+    {
+      "date": "2026-11",
       "title": "Best Presentation Award, Qiushi Honor's Program Research Exhibition (2026–2027 A/W)",
       "awarder": "Department of Psychology and Behavioral Sciences, Zhejiang University"
     },
@@ -158,9 +163,14 @@
       "date": "2026 – Present"
     },
     {
+      "date": "2026–2027",
       "position": "Peer Mentor Group Leader",
-      "organization": "Psychology (Qiushi Honor’s Program) & Brain-Machine Intelligence Class, Zhejiang University",
-      "date": "2026–2027"
+      "organization": "Psychology (Qiushi Honor’s Program), Chu Kochen Honors College, Zhejiang University"
+    },
+    {
+      "date": "2026–2027",
+      "position": "Peer Mentor Group Leader",
+      "organization": "Brain-Machine Intelligence Class, Qiushi College, Zhejiang University"
     },
     {
       "position": "Member, Science Popularization Center",
