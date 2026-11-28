@@ -97,6 +97,9 @@ ninja.data = [{
           section: "News",},{id: "news-presented-a-poster-at-the-2026-annual-meeting-of-the-consciousness-science-branch-chinese-society-for-cognitive-science-25-26-november-does-imagination-change-reality-judgements-a-random-three-alternative-paradigm-with-signal-detection-analysis",
           title: 'Presented a poster at the 2026 Annual Meeting of the Consciousness Science Branch,...',
           description: "",
+          section: "News",},{id: "news-won-a-first-class-scholarship-in-the-top-notch-student-training-program-in-basic-disciplines-awarded-by-chu-kochen-honors-college-zhejiang-university",
+          title: 'Won a First-Class Scholarship in the Top-Notch Student Training Program in Basic Disciplines,...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
