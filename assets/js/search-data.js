@@ -100,6 +100,9 @@ ninja.data = [{
           section: "News",},{id: "news-won-a-first-class-scholarship-in-the-top-notch-student-training-program-in-basic-disciplines-awarded-by-chu-kochen-honors-college-zhejiang-university",
           title: 'Won a First-Class Scholarship in the Top-Notch Student Training Program in Basic Disciplines,...',
           description: "",
+          section: "News",},{id: "news-hosted-the-inaugural-forum-of-co-lab-the-group-i-coordinate-the-first-zhejiang-university-student-forum-on-the-science-of-consciousness-where-professor-georg-northoff-university-of-ottawa-spoke-on-consciousness-an-interdisciplinary-puzzle",
+          title: 'Hosted the inaugural forum of CO-LAB, the group I coordinate: the first Zhejiang...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
