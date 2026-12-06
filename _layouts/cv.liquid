@@ -324,6 +324,9 @@ layout: default
                       {% if entry.organization %}
                         <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.organization }}</h6>
                       {% endif %}
+                      {% if entry.description %}
+                        <p class="ml-1 ml-md-4" style="font-size: 0.85rem; margin-bottom: 0;">{{ entry.description }}</p>
+                      {% endif %}
                     </div>
                   </div>
                 </li>
