@@ -197,7 +197,17 @@
         "C",
         "MATLAB",
         "PsychoPy",
-        "jsPsych"
+        "jsPsych",
+        "R (beginner)",
+        "Git"
+      ]
+    },
+    {
+      "name": "Systems",
+      "keywords": [
+        "Windows",
+        "macOS",
+        "Linux"
       ]
     }
   ],
