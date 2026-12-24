@@ -4,7 +4,7 @@
     "label": "Undergraduate Student",
     "institution": "Zhejiang University",
     "email": "psychwangzihao@zju.edu.cn",
-    "summary": "Undergraduate in Psychology (Qiushi Honor’s Program) at Zhejiang University, leading the Imaging & Imagery research programme: the cognitive and neural mechanisms of imagination and its relation to perception, and computational modelling of brain-state dynamics from resting-state fMRI.",
+    "summary": "Undergraduate in Psychology (Qiushi Honor’s Program) at Zhejiang University, leading the Imaging & Imagery research programme: the cognitive and neural mechanisms of imagination and its relation to perception.",
     "location": {
       "address": "866 Yuhangtang Road, Hangzhou 310058, China",
       "city": "Hangzhou",
@@ -55,23 +55,12 @@
   "research": [
     {
       "name": "Zhejiang University",
-      "position": "Undergraduate Researcher, Dr. Yuzheng Hu¹ and Dr. Xiaoqing Gao²",
-      "summary": "¹Department of Psychology and Behavioral Sciences; ²Center for Psychological Sciences."
+      "position": "Undergraduate Researcher, Dr. Yuzheng Hu¹",
+      "summary": "¹Department of Psychology and Behavioral Sciences, Zhejiang University."
     },
     {
       "name": "State Key Laboratory of Brain-Machine Intelligence, Zhejiang University",
       "position": "Member, Navigating Talent Program, Dr. Dian Lyu"
-    },
-    {
-      "name": "Zhejiang University",
-      "position": "BrainState: a brain-state measurement toolkit",
-      "startDate": "2026-09-01",
-      "highlights": [
-        "Dynamic brain entropy over sliding windows, clustered by k-means into recurrent brain states, described by occupancy and dwell time.",
-        "The same measures then go to patient groups against matched controls.",
-        "Following up on published brain-state work from Dr. Xiaoqing Gao’s group."
-      ],
-      "url": "/research/brain-state/"
     },
     {
       "name": "Zhejiang University, in collaboration with Dr. Jianghao Liu, Paris Brain Institute (ICM)",
@@ -82,8 +71,7 @@
         "Design and methods: the protocol pairs a near-threshold perceptual detection task with an imagery task, plus electrophysiological and neuromodulation measures of visual-cortical and prefrontal involvement.",
         "Role: built the experimental platform at Zhejiang University and was responsible for participant recruitment, data collection and analysis, and quality control.",
         "Imaging studies are in preparation: an fMRI study of where and when imagery enters perception, and a TMS–EEG study of whether the visual-cortical node is necessary."
-      ],
-      "url": "/research/imagination/"
+      ]
     },
     {
       "name": "Zhejiang University",
@@ -236,12 +224,6 @@
       "name": "Imagination",
       "keywords": [
         "its neuro & cognitive mechanisms, its relation to perception, and its absence (aphantasia)"
-      ]
-    },
-    {
-      "name": "Brain-state dynamics",
-      "keywords": [
-        "resting-state fMRI; brain entropy, functional connectivity and EEG; healthy people and patients"
       ]
     }
   ]
