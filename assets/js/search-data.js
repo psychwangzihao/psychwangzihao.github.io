@@ -9,14 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-research",
-          title: "research",
-          description: "Two lines of work, one question — what a brain is doing when there is something it is like to be it.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/";
-          },
-        },{id: "nav-news",
+  },{id: "nav-news",
           title: "news",
           description: "",
           section: "Navigation",
